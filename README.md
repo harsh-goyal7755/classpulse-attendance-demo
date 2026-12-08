@@ -2,6 +2,11 @@
 
 ClassPulse is a responsive, offline-first prototype based on the supplied **Multimodal Attendance & Engagement Agent** brief. It contains a dashboard and a live session workspace for a classroom demonstration.
 
+## 🎬 Project Demonstration
+
+[![Watch ClassPulse Project Demonstration](https://img.youtube.com/vi/a7kVHlvBU3o/maxresdefault.jpg)](https://www.youtube.com/watch?v=a7kVHlvBU3o)
+
+Click the thumbnail above to watch the complete ClassPulse demonstration.
 ## What works
 
 - Start and end a timed classroom session.
